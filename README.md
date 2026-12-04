@@ -1,5 +1,5 @@
-# Hi 👋, I'm Shanice Naliaka
-
+ <h1 align="center">Hi 👋, I'm Shanice Naliaka</h1>
+ 
 <h3 align="center">Software Developer | QA Engineer | Application Support & Implementation Engineer</h3>
 
 <p align="center">
