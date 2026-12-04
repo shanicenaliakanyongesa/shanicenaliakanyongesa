@@ -94,7 +94,3 @@ I enjoy building applications, testing software, integrating systems, troublesho
 - Microsoft Copilot Studio
 
 ---
-
-### 🌱 Currently Exploring
-
-- Advanced Play
