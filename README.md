@@ -61,20 +61,6 @@ I enjoy building applications, testing software, integrating systems, troublesho
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-**Testing Skills**
-
-- End-to-End (E2E) Testing
-- API Testing & Automation
-- Functional Testing
-- Regression Testing
-- Cross-Browser Testing
-- Page Object Model (POM)
-- Test Fixtures & Assertions
-- Test Case Design & Execution
-- Defect Reporting & Tracking
-- User Acceptance Testing (UAT)
-- CI/CD Test Integration
-
 ---
 
 ### 🛠️ Technology Stack
