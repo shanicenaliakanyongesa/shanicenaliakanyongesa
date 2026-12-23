@@ -1,4 +1,4 @@
-Here is a readme make it less wordy, remove too much repaetition or advise on what to change
+
  <h1 align="center">Hi 👋, I'm Shanice Naliaka</h1>
  
 <h3 align="center">Software Developer | QA Engineer | Application Support & Implementation Engineer</h3>
