@@ -1,52 +1,73 @@
-# Hi 👋 , I'm Shanice Naliaka
+Here is a readme make it less wordy, remove too much repaetition or advise on what to change
+ <h1 align="center">Hi 👋, I'm Shanice Naliaka</h1>
+ 
+<h3 align="center">Software Developer | QA Engineer | Application Support & Implementation Engineer</h3>
 
-### Software Developer | QA Engineer | Application Support & Implementation Engineer
+<p align="center">
+  Software Development · Quality Assurance · System Integration · Digital Solutions
+</p>
 
-Software Development · Quality Assurance · System Integration · Technical Support
-
----
-
-### About Me
-
-Computer Science graduate with practical experience in software development, test automation, enterprise system implementation, and application support.
-
-I enjoy building reliable applications, improving software quality, integrating systems, and solving technical problems.
-
-- Full-stack and backend application development
-- API testing and end-to-end test automation
-- Enterprise application implementation and support
-- Database management and system integration
-- Exploring cloud technologies, data analytics, and AI
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shanicenaliakanyongesa&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
+</p>
 
 ---
 
-### Technical Skills
+### 👩🏽‍💻 About Me
 
-| Category                              | Technologies & Skills                                                                           |
-| ------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| **Development**                       | JavaScript, TypeScript, Python, PHP, React, Node.js, Express, FastAPI                           |
-| **QA & Testing**                      | Playwright, Cypress, API Testing, E2E Testing, UAT, Regression Testing, Postman                 |
-| **Databases**                         | MongoDB, PostgreSQL, MySQL, Microsoft SQL Server                                                |
-| **Application Support & Integration** | REST APIs, SQL, System Configuration, Troubleshooting, Incident Management, Root Cause Analysis |
-| **DevOps & Cloud**                    | Git, GitHub Actions, CI/CD, Linux, AWS Fundamentals                                             |
-| **Data & Automation**                 | Power BI, Power Automate, Azure Functions, Power Platform                                       |
+Computer Science graduate and technology professional with experience in software development, quality assurance, enterprise implementation, and application support.
 
----
+I enjoy building applications, testing software, integrating systems, troubleshooting technical issues, and developing data-driven solutions.
 
-### Development & Testing Tools
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,javascript,typescript,php,react,nodejs,express,fastapi](https://skillicons.dev/icons?i=python,javascript,typescript,php,react,nodejs,express,fastapi)" alt="Programming languages and frameworks" /> \</p>
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres](https://skillicons.dev/icons?i=mongodb,mysql,postgres)" alt="Databases" /> \</p>
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,aws,azure](https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,aws,azure)" alt="Development and infrastructure tools" /> \</p>
-
-\<p align="left">   \<img src="[https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge\&logo=playwright\&logoColor=white)" alt="Playwright" />   \<img src="[https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge\&logo=cypress\&logoColor=white)" alt="Cypress" />   \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" alt="Postman" />   \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)" alt="GitHub Actions" /> \</p>
-
-**Additional Tools:** Power BI · Microsoft SQL Server · Power Platform · Power Automate · Azure Functions · Copilot Studio
+- 💻 Interested in full-stack and backend development.
+- 🧪 Passionate about software quality and test automation.
+- 🔍 Experienced in application support, troubleshooting, and system implementation.
+- 🔌 Interested in fintech integrations, APIs, and enterprise solutions.
+- 📊 Exploring data analytics, artificial intelligence, and cloud technologies.
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=shanicenaliakanyongesa&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=shanicenaliakanyongesa\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile Views" />
-\</p>
+### 🔍 Core Areas
+
+| Area | Skills |
+|---|---|
+| 💻 Development | Full-Stack Development, Backend Development, JavaScript, TypeScript, React, Node.js, Python |
+| 🧪 Quality Assurance | Manual Testing, API Testing, UAT, Regression Testing, E2E Testing, Playwright, Selenium, Cypress |
+| 🔌 Implementation | REST APIs, Fintech Integrations, Deployment, System Configuration |
+| 🛠️ Technical Support | SQL, Troubleshooting, Incident Management, Root Cause Analysis |
+| 📊 Data & AI | SQL, Python, Power BI, Machine Learning |
+| ⚙️ DevOps | Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD |
+
+---
+### 🧪 QA Automation & Testing
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+---
+
+### 🛠️ Technology Stack
+
+**Programming Languages & Frameworks**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php,react,nodejs,express,fastapi" alt="Programming Languages and Frameworks" />
+</p>
+
+**Databases**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" alt="Databases" />
+</p>
+
+**Development & Infrastructure**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,kubernetes,linux,aws,azure" alt="Development and Infrastructure Tools" />
+</p>
+
