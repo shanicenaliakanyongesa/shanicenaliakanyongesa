@@ -1,96 +1,52 @@
- <h1 align="center">Hi 👋, I'm Shanice Naliaka</h1>
- 
-<h3 align="center">Software Developer | QA Engineer | Application Support & Implementation Engineer</h3>
+# Hi 👋 , I'm Shanice Naliaka
 
-<p align="center">
-  Software Development · Quality Assurance · System Integration · Digital Solutions
-</p>
+### Software Developer | QA Engineer | Application Support & Implementation Engineer
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shanicenaliakanyongesa&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
-</p>
+Software Development · Quality Assurance · System Integration · Technical Support
 
 ---
 
-### 👩🏽‍💻 About Me
+### About Me
 
-Computer Science graduate and technology professional with experience in software development, quality assurance, enterprise implementation, and application support.
+Computer Science graduate with practical experience in software development, test automation, enterprise system implementation, and application support.
 
-I enjoy building applications, testing software, integrating systems, troubleshooting technical issues, and developing data-driven solutions.
+I enjoy building reliable applications, improving software quality, integrating systems, and solving technical problems.
 
-- 💻 Interested in full-stack and backend development.
-- 🧪 Passionate about software quality and test automation.
-- 🔍 Experienced in application support, troubleshooting, and system implementation.
-- 🔌 Interested in fintech integrations, APIs, and enterprise solutions.
-- 📊 Exploring data analytics, artificial intelligence, and cloud technologies.
-
----
-
-### 🔍 Core Areas
-
-| Area | Skills |
-|---|---|
-| 💻 Development | Full-Stack Development, Backend Development, JavaScript, TypeScript, React, Node.js, Python |
-| 🧪 Quality Assurance | Manual Testing, API Testing, UAT, Regression Testing, E2E Testing, Playwright, Selenium, Cypress |
-| 🔌 Implementation | REST APIs, Fintech Integrations, Deployment, System Configuration |
-| 🛠️ Technical Support | SQL, Troubleshooting, Incident Management, Root Cause Analysis |
-| 📊 Data & AI | SQL, Python, Power BI, Machine Learning |
-| ⚙️ DevOps | Docker, Kubernetes, Linux, Git, GitHub Actions, CI/CD |
+- Full-stack and backend application development
+- API testing and end-to-end test automation
+- Enterprise application implementation and support
+- Database management and system integration
+- Exploring cloud technologies, data analytics, and AI
 
 ---
 
-### 🚀 Featured Projects
+### Technical Skills
 
-| Project | Description | Technologies |
-|---|---|---|
-| **ShopSmart E-commerce** | Full-stack e-commerce application with product management, authentication, shopping cart, orders, and Paystack payment integration. | React, TypeScript, Node.js, Express, MongoDB, Paystack |
-| **MindTrack** | Mental health application incorporating machine learning and data-driven insights. | React, FastAPI, Python, SQLite, Machine Learning |
-| **Movie Recommendation System** | Recommendation system using machine learning techniques. | Python, Machine Learning |
-| **Netflix Data Analytics** | Data visualization and analytical insights using Power BI. | Power BI, Data Analytics |
-| **Portfolio & Test Automation** | Software portfolio and automated testing projects. | React, Playwright, JavaScript |
-
----
-
-### 🧪 QA Automation & Testing
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
-  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+| Category                              | Technologies & Skills                                                                           |
+| ------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| **Development**                       | JavaScript, TypeScript, Python, PHP, React, Node.js, Express, FastAPI                           |
+| **QA & Testing**                      | Playwright, Cypress, API Testing, E2E Testing, UAT, Regression Testing, Postman                 |
+| **Databases**                         | MongoDB, PostgreSQL, MySQL, Microsoft SQL Server                                                |
+| **Application Support & Integration** | REST APIs, SQL, System Configuration, Troubleshooting, Incident Management, Root Cause Analysis |
+| **DevOps & Cloud**                    | Git, GitHub Actions, CI/CD, Linux, AWS Fundamentals                                             |
+| **Data & Automation**                 | Power BI, Power Automate, Azure Functions, Power Platform                                       |
 
 ---
 
-### 🛠️ Technology Stack
+### Development & Testing Tools
 
-**Programming Languages & Frameworks**
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,javascript,typescript,php,react,nodejs,express,fastapi](https://skillicons.dev/icons?i=python,javascript,typescript,php,react,nodejs,express,fastapi)" alt="Programming languages and frameworks" /> \</p>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php,react,nodejs,express,fastapi" alt="Programming Languages and Frameworks" />
-</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres](https://skillicons.dev/icons?i=mongodb,mysql,postgres)" alt="Databases" /> \</p>
 
-**Databases**
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,aws,azure](https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,aws,azure)" alt="Development and infrastructure tools" /> \</p>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" alt="Databases" />
-</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge\&logo=playwright\&logoColor=white)" alt="Playwright" />   \<img src="[https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge\&logo=cypress\&logoColor=white)" alt="Cypress" />   \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" alt="Postman" />   \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)" alt="GitHub Actions" /> \</p>
 
-**Development & Infrastructure**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,kubernetes,linux,aws,azure" alt="Development and Infrastructure Tools" />
-</p>
-
-**Additional Tools**
-
-- Power BI
-- Microsoft SQL Server
-- Postman
-- Power Platform
-- Azure Functions
-- Microsoft Power Automate
-- Microsoft Copilot Studio
+**Additional Tools:** Power BI · Microsoft SQL Server · Power Platform · Power Automate · Azure Functions · Copilot Studio
 
 ---
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=shanicenaliakanyongesa&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=shanicenaliakanyongesa\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile Views" />
+\</p>
